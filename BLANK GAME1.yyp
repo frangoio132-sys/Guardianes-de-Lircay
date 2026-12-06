@@ -24,7 +24,6 @@
     {"$GMFolder":"","%Name":"Terreno","folderPath":"folders/Assets/Terreno.yy","name":"Terreno","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Fondos parallax","folderPath":"folders/Fondos parallax.yy","name":"Fondos parallax","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Fuentes","folderPath":"folders/Fuentes.yy","name":"Fuentes","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"Sonidos","folderPath":"folders/Sonidos.yy","name":"Sonidos","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Menus","folderPath":"folders/Menus.yy","name":"Menus","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objetos","folderPath":"folders/Objetos.yy","name":"Objetos","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Coleccionable","folderPath":"folders/Objetos/Coleccionable.yy","name":"Coleccionable","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -37,6 +36,7 @@
     {"$GMFolder":"","%Name":"TerrenoPantano","folderPath":"folders/Objetos/TerrenoPantano.yy","name":"TerrenoPantano","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Paginas del diario","folderPath":"folders/Paginas del diario.yy","name":"Paginas del diario","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sonidos","folderPath":"folders/Sonidos.yy","name":"Sonidos","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Tiles","folderPath":"folders/Tiles.yy","name":"Tiles","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[
@@ -168,6 +168,7 @@
     {"id":{"name":"Menu_sprite","path":"sprites/Menu_sprite/Menu_sprite.yy",},},
     {"id":{"name":"mis","path":"sprites/mis/mis.yy",},},
     {"id":{"name":"nubes","path":"sprites/nubes/nubes.yy",},},
+    {"id":{"name":"PantallaDeInicio","path":"sprites/PantallaDeInicio/PantallaDeInicio.yy",},},
     {"id":{"name":"sky","path":"sprites/sky/sky.yy",},},
     {"id":{"name":"Sprite101","path":"sprites/Sprite101/Sprite101.yy",},},
     {"id":{"name":"Sprite102","path":"sprites/Sprite102/Sprite102.yy",},},
