@@ -13,30 +13,25 @@
     {"name":"inst_6B3664CC","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_3C3DE151","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_A1D5957","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_1770BEB9","path":"rooms/Inicio/Inicio.yy",},
     {"name":"inst_4FA872CF","path":"rooms/Inicio/Inicio.yy",},
-    {"name":"inst_280CBE5B","path":"rooms/Inicio/Inicio.yy",},
     {"name":"inst_16CA0C90","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_3D40FB8B","path":"rooms/Inicio/Inicio.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRAssetLayer":"","%Name":"Assets_1","assets":[
-        {"$GMRSpriteGraphic":"v1","%Name":"graphic_3F059F55","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_3F059F55","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5,"scaleY":1.5,"spriteId":{"name":"HugoStand","path":"sprites/HugoStand/HugoStand.yy",},"x":416.0,"y":384.0,},
-        {"$GMRSpriteGraphic":"v1","%Name":"graphic_2DEE9F80","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_2DEE9F80","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5,"scaleY":1.5,"spriteId":{"name":"Juan_idle","path":"sprites/Juan_idle/Juan_idle.yy",},"x":749.0,"y":384.0,},
-        {"$GMRTextItem":"v3","%Name":"text_892000B","alignment":0,"charSpacing":0.0,"colour":4294967295,"fontId":{"name":"Comic_sans","path":"fonts/Comic_sans/Comic_sans.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_892000B","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"text":"Salir","wrap":false,"x":522.0,"y":524.0,},
+        {"$GMRTextItem":"v3","%Name":"text_892000B","alignment":0,"charSpacing":0.0,"colour":4294967295,"fontId":{"name":"Comic_sans","path":"fonts/Comic_sans/Comic_sans.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_892000B","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"text":"Salir","wrap":false,"x":50.0,"y":832.0,},
+        {"$GMRTextItem":"v3","%Name":"text_4C6827AF","alignment":0,"charSpacing":0.0,"colour":4294967295,"fontId":{"name":"Comic_sans","path":"fonts/Comic_sans/Comic_sans.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_4C6827AF","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":2.2,"scaleY":2.2,"text":"Comenzar","wrap":false,"x":612.0,"y":829.8,},
       ],"depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_1","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_1770BEB9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1770BEB9","objectId":{"name":"Button_obj","path":"objects/Button_obj/Button_obj.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Button_obj","path":"objects/Button_obj/Button_obj.yy",},"propertyId":{"name":"button_id","path":"objects/Button_obj/Button_obj.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"6",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":8.0,"scaleY":9.0,"x":352.0,"y":320.0,},
         {"$GMRInstance":"v4","%Name":"inst_4FA872CF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4FA872CF","objectId":{"name":"Button_obj","path":"objects/Button_obj/Button_obj.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Button_obj","path":"objects/Button_obj/Button_obj.yy",},"propertyId":{"name":"button_id","path":"objects/Button_obj/Button_obj.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"8",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":4.125,"scaleY":3.0,"x":512.0,"y":512.0,},
-        {"$GMRInstance":"v4","%Name":"inst_280CBE5B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_280CBE5B","objectId":{"name":"Button_obj","path":"objects/Button_obj/Button_obj.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Button_obj","path":"objects/Button_obj/Button_obj.yy",},"propertyId":{"name":"button_id","path":"objects/Button_obj/Button_obj.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"7",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":8.0,"scaleY":9.0,"x":683.0,"y":320.0,},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":4.125,"scaleY":3.0,"x":40.0,"y":820.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3D40FB8B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3D40FB8B","objectId":{"name":"Button_obj","path":"objects/Button_obj/Button_obj.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"Button_obj","path":"objects/Button_obj/Button_obj.yy",},"propertyId":{"name":"button_id","path":"objects/Button_obj/Button_obj.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"10",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":11.5625,"scaleY":2.9375,"x":599.0,"y":829.8,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"PantallaDeInicio","path":"sprites/PantallaDeInicio/PantallaDeInicio.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"Inicio",
   "parent":{
@@ -57,7 +52,7 @@
     "Height":900,
     "inheritRoomSettings":false,
     "persistent":false,
-    "Width":1600,
+    "Width":1500,
   },
   "sequenceId":null,
   "views":[

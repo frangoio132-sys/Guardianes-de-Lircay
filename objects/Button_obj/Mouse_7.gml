@@ -30,9 +30,12 @@ switch button_id{
 	case 8: // Salir
 		game_end()
 		break;
-	case 9: //Nivel Hugo
+	case 9: //volver al inicio
 		room_goto(Inicio)
 		Menu_manager.paused = false
         Menu_manager.update_pause()
+		break;
+	case 10:
+		room_goto(Seleccionar_personaje)
 		break;
 }
