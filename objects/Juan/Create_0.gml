@@ -260,9 +260,6 @@ stateAirAttack = function(){ // Falta hacer que haga el motion input y yaaa
 			sprite_index = Juan_Landing_air_attack
 			state = stateAttack
 		}else if sprite_index == Juan_Air_attack_side{
-			if image_index > 1{
-				image_index -= 1
-			}
 			sprite_index = Juan_attack_1
 			state = stateAttack
 		}
