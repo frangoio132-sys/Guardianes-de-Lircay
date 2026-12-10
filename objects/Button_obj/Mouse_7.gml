@@ -5,10 +5,14 @@ switch button_id{
         Menu_manager.update_pause()
 		break;
 	case 1: // back to pause menu
+		if layer_get_visible("Diario_layer") {
+			audio_play_sound(book_close, 0, false)
+		}
 		layer_set_visible("Pause_layer", true)
 		layer_set_visible("Diario_layer", false)
 		break;
 	case 2: // boton paraw ver el diario
+		audio_play_sound(map_open, 0, false, 0.6)
 		layer_set_visible("Pause_layer", false)
 		layer_set_visible("Diario_layer", true)
 		break;

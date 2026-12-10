@@ -1,3 +1,6 @@
+footsteps = ds_list_create()
+ds_list_add(footsteps, digital_footstep_grass_1, digital_footstep_grass_2, digital_footstep_grass_3, digital_footstep_grass_4)
+
 gravedad = 0.4
 vel_y = 0.0
 max_vel_y = 15
@@ -84,6 +87,7 @@ Aplicar_vuelo = function(){
 }
 	
 Attack_1 = function(){
+	audio_play_sound(sword_slash_476148, 0, false, 0.7, 0.5)
 	if directionx != 0{
 		image_xscale = directionx
 	}
@@ -101,6 +105,7 @@ Attack_1 = function(){
 }
 
 Attack_2= function(){
+	audio_play_sound(sword_slash_476148, 0, false, 0.7, 0.5)
 	if directionx != 0{
 		image_xscale = directionx
 	}
@@ -118,6 +123,9 @@ Attack_2= function(){
 }
 
 Attack_air = function(){
+	
+	audio_play_sound(sword_slash_476148, 0, false, 0.7, 0.5)
+	
 	if directionx != 0{
 		image_xscale = directionx
 	}

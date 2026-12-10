@@ -25,6 +25,7 @@ ds_list_add(Diario, Diario_page_0, Diario_page_1_Juan, Diario_page_2_Hugo, Diari
 next_page = function(){
 	if ds_list_size(Player.Pages)-1 > Page_index {
 		Page_index++
+		audio_play_sound(page_turn, 0, false, 0.6)
 		Page_image.sprite_index = ds_list_find_value(Diario, ds_list_find_value(Player.Pages, Page_index) )
 	}
 }
@@ -32,6 +33,7 @@ next_page = function(){
 last_page = function(){
 	if Page_index > 0 {
 		Page_index--
+		audio_play_sound(page_turn, 0, false, 0.6)
 		Page_image.sprite_index = ds_list_find_value(Diario, ds_list_find_value(Player.Pages, Page_index))
 	}
 }
