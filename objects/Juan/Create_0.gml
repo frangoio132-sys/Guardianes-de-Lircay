@@ -87,7 +87,7 @@ Aplicar_vuelo = function(){
 }
 	
 Attack_1 = function(){
-	audio_play_sound(sword_slash_476148, 0, false, 0.7, 0.5)
+	audio_play_sound(voicebosch_sword_block_the_ballad_of_blades_257226, 0, false, 0.3)
 	if directionx != 0{
 		image_xscale = directionx
 	}
@@ -105,7 +105,7 @@ Attack_1 = function(){
 }
 
 Attack_2= function(){
-	audio_play_sound(sword_slash_476148, 0, false, 0.7, 0.5)
+	audio_play_sound(sword_slash_476148, 0, false, 0.5, 0.2)
 	if directionx != 0{
 		image_xscale = directionx
 	}
@@ -124,7 +124,7 @@ Attack_2= function(){
 
 Attack_air = function(){
 	
-	audio_play_sound(sword_slash_476148, 0, false, 0.7, 0.5)
+	audio_play_sound(sword_slash_476148, 0, false, 0.5, 0.5)
 	
 	if directionx != 0{
 		image_xscale = directionx
@@ -230,7 +230,7 @@ stateFly = function(){ //volar
 	}
 }
 	
- stateAttack = function(){ // estos ataque voy a hacer que vuelvan al state free al terminar la animacion nomas
+stateAttack = function(){ // estos ataque voy a hacer que vuelvan al state free al terminar la animacion nomas
 	
 	Aplicar_gravedad()
 	vel_x = lerp(vel_x, 0, 0.1)
@@ -268,6 +268,7 @@ stateAirAttack = function(){ // Falta hacer que haga el motion input y yaaa
 			sprite_index = Juan_Landing_air_attack
 			state = stateAttack
 		}else if sprite_index == Juan_Air_attack_side{
+			audio_play_sound(voicebosch_sword_block_the_ballad_of_blades_257226, 0, false, 0.3, 0.22)
 			sprite_index = Juan_attack_1
 			state = stateAttack
 		}

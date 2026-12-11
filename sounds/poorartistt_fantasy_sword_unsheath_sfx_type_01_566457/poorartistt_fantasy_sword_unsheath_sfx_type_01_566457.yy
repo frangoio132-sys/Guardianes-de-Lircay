@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"poorartistt_fantasy_sword_unsheath_sfx_type_01_566457",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.04,
+  "exportDir":"",
+  "name":"poorartistt_fantasy_sword_unsheath_sfx_type_01_566457",
+  "parent":{
+    "name":"Sonidos",
+    "path":"folders/Sonidos.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"poorartistt_fantasy_sword_unsheath_sfx_type_01_566457.mp3",
+  "volume":1.0,
+}
