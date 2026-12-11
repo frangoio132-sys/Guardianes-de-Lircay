@@ -119,6 +119,7 @@ Get_Hit = function(){
 	alarm_set(0, 15)
 	vida--
 	vel_y = -3
+	audio_play_sound(universfield_punch_02_123106, 0, false, 0.5, 0.3)
 	if (0  >= vida ){
 		instance_destroy()
 	}

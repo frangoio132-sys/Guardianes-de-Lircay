@@ -107,6 +107,7 @@ Get_Hit = function(){
 	vida--
 	image_index = 0
 	sprite_index = bumblebee
+	audio_play_sound(universfield_punch_02_123106, 0, false, 0.5, 0.3)
 	if (0  >= vida ){
 		instance_destroy()
 	}
